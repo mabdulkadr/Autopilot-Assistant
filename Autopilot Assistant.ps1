@@ -1,4 +1,7 @@
 <#
+.TITLE
+    Autopilot Assistant
+
 .SYNOPSIS
     Autopilot Assistant GUI for HWID collection and Intune Autopilot import.
 
@@ -17,19 +20,39 @@
     - Exit 0: Completed successfully
     - Exit 1: Failed or requires further action
 
+.TAGS
+    Autopilot,Intune,Graph,HWID,GUI,WPF
+
+.PLATFORM
+    Windows
+
+.PERMISSIONS
+    Requires Administrator for hardware hash collection. Microsoft Graph delegated
+    scopes: User.Read, Device.Read.All, DeviceManagementServiceConfig.ReadWrite.All.
+
+.AUTHOR
+    Mohammad Abdelkader Omar
+
+.VERSION
+    2.0
+
+.CHANGELOG
+    2.0 - Full WPF rebuild with Graph API integration and retry support.
+    1.0 - Initial release.
+
+.LASTUPDATE
+    2026-02-10
+
 .EXAMPLE
     .\Autopilot Assistant.ps1
 
 .NOTES
-    Author      : Mohammad Abdelkader Omar
     Website     : https://momar.tech
     LinkedIn    : https://www.linkedin.com/in/mabdulkadr/
     Date        : 2026-02-10
-    Version     : 2.0
-    Changelog   :
-                 2.0 - Full WPF rebuild with Graph API integration and retry support.
-                 1.0 - Initial release.
 #>
+
+#Requires -Version 5.1
 
 #region ======================== BOOTSTRAPPING / .NET ============================
 Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase | Out-Null
