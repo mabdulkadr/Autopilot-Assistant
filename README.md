@@ -146,6 +146,8 @@ Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Report iss
 GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
 Website: [momar.tech](https://momar.tech)
 
+Tool page: [Autopilot Assistant on momar.tech](https://www.momar.tech/p/autopilot-assistant-tool.html)
+
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
