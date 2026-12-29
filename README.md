@@ -4,9 +4,9 @@
 
 **WPF GUI for Windows Autopilot hardware hash collection and device import**
 
-[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
-[![Platform](https://img.shields.io/badge/Platform-Windows-0F172A?style=for-the-badge)](https://www.microsoft.com/windows)
-[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=for-the-badge)](LICENSE)
+[![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=flat-square&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
+[![Platform](https://img.shields.io/badge/Platform-Windows-0F172A?style=flat-square)](https://www.microsoft.com/windows)
+[![License](https://img.shields.io/badge/License-MIT-F59E0B?style=flat-square)](LICENSE)
 [![CI](https://github.com/mabdulkadr/Autopilot-Assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/mabdulkadr/Autopilot-Assistant/actions/workflows/ci.yml)
 
 </div>
@@ -140,15 +140,15 @@ See [CHANGELOG.md](CHANGELOG.md). Latest: documentation standardised to the unif
 
 Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Report issues at [github.com/mabdulkadr/Autopilot-Assistant/issues](https://github.com/mabdulkadr/Autopilot-Assistant/issues).
 
+## 👤 Author
+
+**Mohammad Abdelkader Omar**
+GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
+Website: [momar.tech](https://momar.tech)
+
 ## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
-
-## 👤 Author
-
-**Mohammad Abdelkader Omar** — [momar.tech](https://www.momar.tech/) · Tool page: [Autopilot Assistant on momar.tech](https://www.momar.tech/p/autopilot-assistant-tool.html) · GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
-
----
 
 ## ⚠️ Disclaimer
 
