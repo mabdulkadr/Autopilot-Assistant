@@ -1,10 +1,8 @@
 <div align="center">
 
-# Autopilot Assistant
+# 🚀 Autopilot Assistant
 
 **WPF GUI for Windows Autopilot hardware hash collection and device import**
-
-أداة WPF لتجميع بصمات أجهزة Windows Autopilot واستيرادها إلى Intune ومتابعة نتائج الرفع.
 
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-5391FE?style=for-the-badge&logo=powershell&logoColor=white)](https://learn.microsoft.com/en-us/powershell/)
 [![Platform](https://img.shields.io/badge/Platform-Windows-0F172A?style=for-the-badge)](https://www.microsoft.com/windows)
@@ -13,11 +11,11 @@
 
 </div>
 
-## Overview
+## 📋 Overview
 
 Autopilot Assistant is a WPF tool for Windows Autopilot onboarding. It lets you collect the hardware hash (HWID) from a device, connect to Microsoft Graph with interactive delegated sign-in, import devices into Intune Autopilot, skip uploads when a serial number is already registered, and check import status while keeping a local log of each run — all in one window.
 
-## Features
+## ✨ Features
 
 - **Device information panel** — device model, name, manufacturer, serial number; free storage (GB) and TPM version; internet connectivity status; session details: machine, user, and elevation.
 - **Method 1 — Collect HWID (no upload)** — exports a CSV in the format Autopilot expects; works without a Graph connection, so you can prepare the CSV offline.
@@ -26,13 +24,13 @@ Autopilot Assistant is a WPF tool for Windows Autopilot onboarding. It lets you 
 - **Retry engine** — the tool keeps track of failed rows; "Retry Failed Uploads" submits only those rows and leaves successful ones alone.
 - **Message Center** — a live log console with INFO, SUCCESS, WARN, and ERROR levels; the same messages go to `C:\AutopilotAssistant\Logs\app_YYYYMMDD.log`.
 
-## Screenshots
+## 📸 Screenshots
 
 ![Autopilot Assistant main window with the device information panel, upload methods, and Message Center](Screenshot.png)
 
 *Main window with the device information panel, the two upload methods, and the Message Center.*
 
-## Requirements
+## ⚙️ Requirements
 
 | Requirement | Details |
 | --- | --- |
@@ -61,7 +59,7 @@ C:\AutopilotAssistant\
 
 The tool writes no data outside this folder.
 
-## Installation
+## 🚀 Installation
 
 ```powershell
 git clone https://github.com/mabdulkadr/Autopilot-Assistant.git
@@ -69,7 +67,7 @@ git clone https://github.com/mabdulkadr/Autopilot-Assistant.git
 
 This repository ships source scripts only. Run `Run-GUI.bat` from File Explorer, or start the `.ps1` file from an elevated PowerShell session. If you need a standalone executable, convert the script with [PSWrap](https://github.com/mabdulkadr/PSWrap) and re-sign the result on your own machine. Prebuilt EXEs are no longer committed.
 
-## Usage
+## 💻 Usage
 
 **Option 1 — PowerShell script:**
 
@@ -89,7 +87,7 @@ Set-ExecutionPolicy Bypass -Scope Process -Force
 5. Click **Upload Device to Autopilot**
 6. Review the results and retry any failures
 
-## Examples
+## 📝 Examples
 
 Supported input format (CSV upload / HWID export):
 
@@ -98,7 +96,7 @@ Device Serial Number,Windows Product ID,Hardware Hash
 "PF12345","00330-80000-00000-AAOEM","<base64HWID>"
 ```
 
-## Safety
+## 🛡️ Safety
 
 - Before each upload, the tool checks admin rights, internet access, the Graph modules, and duplicate serial numbers.
 - Sign-in uses delegated Graph scopes only. There is no device-code flow and no app-only secret to manage.
@@ -107,12 +105,12 @@ Device Serial Number,Windows Product ID,Hardware Hash
 - Uploads run in an STA runspace pool with a dispatcher timer, so the window stays responsive.
 - Test Group Tag and Assigned User values on a pilot device before onboarding a full fleet.
 
-## Logging & Exit Codes
+## 📊 Logging & Exit Codes
 
 - The Message Center logs INFO, SUCCESS, WARN, and ERROR levels to the window and to daily files at `C:\AutopilotAssistant\Logs\app_YYYYMMDD.log`.
 - Autopilot Assistant is a GUI tool: it runs until the window is closed; import outcomes are reported per device in the results window (Success / Queued / Duplicate / Failed).
 
-## Troubleshooting
+## 🔍 Troubleshooting
 
 | Symptom | Likely Cause | Fix |
 | --- | --- | --- |
@@ -122,7 +120,7 @@ Device Serial Number,Windows Product ID,Hardware Hash
 | Upload shows "Duplicate" | Serial already exists in Autopilot | Check existing devices, or use Retry Failed |
 | UI freezes during upload | Rare; background job issue | Restart the tool |
 
-## Project Structure
+## 🗂️ Project Structure
 
 ```text
 Autopilot-Assistant/
@@ -134,25 +132,25 @@ Autopilot-Assistant/
 `-- README.md
 ```
 
-## Changelog
+## 📜 Changelog
 
 See [CHANGELOG.md](CHANGELOG.md). Latest: documentation standardised to the unified layout (2026-12-29).
 
-## Contributing
+## 🤝 Contributing
 
 Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Report issues at [github.com/mabdulkadr/Autopilot-Assistant/issues](https://github.com/mabdulkadr/Autopilot-Assistant/issues).
 
-## License
+## 📄 License
 
 This project is licensed under the [MIT License](LICENSE).
 
-## Author
+## 👤 Author
 
 **Mohammad Abdelkader Omar** — [momar.tech](https://www.momar.tech/) · Tool page: [Autopilot Assistant on momar.tech](https://www.momar.tech/p/autopilot-assistant-tool.html) · GitHub: [@mabdulkadr](https://github.com/mabdulkadr)
 
 ---
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 This tool is provided as-is with no warranty of any kind. Test generated tools in a staging environment before deploying to production. The authors assume no liability for any damage or data loss resulting from their use.
 
